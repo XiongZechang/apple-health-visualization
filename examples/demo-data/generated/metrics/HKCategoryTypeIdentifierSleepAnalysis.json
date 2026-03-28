@@ -1,0 +1,20 @@
+{
+  "metricId": "HKCategoryTypeIdentifierSleepAnalysis",
+  "label": "Sleep",
+  "unit": "hr",
+  "aggregation": "sum",
+  "description": "Sleep duration and stages derived from sleep analysis records.",
+  "series": [
+    {
+      "metricId": "HKCategoryTypeIdentifierSleepAnalysis",
+      "startAt": "2026-03-01T00:00:00.000Z",
+      "endAt": "2026-03-01T23:59:59.000Z",
+      "value": 2.83,
+      "unit": "hr",
+      "sourceName": "Apple Health",
+      "aggregation": "sum",
+      "count": 1
+    }
+  ]
+}
+

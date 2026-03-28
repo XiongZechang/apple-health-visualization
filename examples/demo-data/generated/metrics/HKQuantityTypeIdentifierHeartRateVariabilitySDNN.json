@@ -1,0 +1,20 @@
+{
+  "metricId": "HKQuantityTypeIdentifierHeartRateVariabilitySDNN",
+  "label": "HRV (SDNN)",
+  "unit": "ms",
+  "aggregation": "avg",
+  "description": "Heart rate variability trend.",
+  "series": [
+    {
+      "metricId": "HKQuantityTypeIdentifierHeartRateVariabilitySDNN",
+      "startAt": "2026-03-01T00:00:00.000Z",
+      "endAt": "2026-03-01T23:59:59.000Z",
+      "value": 58,
+      "unit": "ms",
+      "sourceName": "Apple Watch",
+      "aggregation": "avg",
+      "count": 1
+    }
+  ]
+}
+

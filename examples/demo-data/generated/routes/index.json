@@ -1,0 +1,12 @@
+[
+  {
+    "id": "route-demo",
+    "workoutId": "workout-demo",
+    "startAt": "2026-03-01T07:00:05.000Z",
+    "endAt": "2026-03-01T07:00:25.000Z",
+    "pointCount": 3,
+    "distanceKm": 0.16,
+    "elevationGain": 2
+  }
+]
+

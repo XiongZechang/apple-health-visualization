@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-03-28T00:00:00.000Z",
+  "coverage": {
+    "startAt": "2026-03-01T00:00:00.000Z",
+    "endAt": "2026-03-01T23:59:59.000Z"
+  },
+  "disclaimer": "This report is informational only and not medical advice.",
+  "highlights": [
+    "Synthetic demo data only.",
+    "One workout, one route, and one ECG are included.",
+    "Use your own local export for real analysis."
+  ],
+  "metrics": {
+    "activity": [],
+    "sleepRecovery": [],
+    "heartBody": []
+  },
+  "workouts": [
+    {
+      "id": "workout-demo",
+      "activityType": "HKWorkoutActivityTypeRunning",
+      "startAt": "2026-03-01T07:00:00.000Z",
+      "endAt": "2026-03-01T07:30:00.000Z",
+      "durationSec": 1800,
+      "sourceName": "Apple Watch",
+      "distance": 5.12,
+      "distanceUnit": "km",
+      "energy": 312,
+      "energyUnit": "kcal",
+      "avgHeartRate": 149,
+      "minHeartRate": 122,
+      "maxHeartRate": 171,
+      "metadata": {
+        "HKTimeZone": "Asia/Shanghai"
+      },
+      "routeId": "route-demo"
+    }
+  ],
+  "routes": {
+    "count": 1,
+    "sampleIds": [
+      "route-demo"
+    ]
+  },
+  "ecg": {
+    "count": 1,
+    "latest": {
+      "id": "ecg-demo",
+      "recordedAt": "2026-03-01T19:38:34.000Z",
+      "classification": "窦性心律",
+      "lead": "导联I",
+      "samplingHz": 512,
+      "device": "Watch7,18",
+      "softwareVersion": "1.90",
+      "symptoms": "",
+      "birthDate": "2001年10月8日",
+      "waveform": [5.1, 5.4, 5.9, 6.2, 6.0, 5.7, 5.2]
+    }
+  },
+  "warnings": []
+}
+

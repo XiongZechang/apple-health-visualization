@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<HealthData locale="zh_CN">
+  <ExportDate value="2026-03-28 21:37:33 +0800"/>
+  <Me HKCharacteristicTypeIdentifierDateOfBirth="2001-10-08" HKCharacteristicTypeIdentifierBiologicalSex="HKBiologicalSexMale" HKCharacteristicTypeIdentifierBloodType="HKBloodTypeNotSet" HKCharacteristicTypeIdentifierFitzpatrickSkinType="HKFitzpatrickSkinTypeNotSet" HKCharacteristicTypeIdentifierCardioFitnessMedicationsUse="HKCardioFitnessMedicationsUseNone"/>
+  <Record type="HKQuantityTypeIdentifierStepCount" sourceName="Apple Watch" sourceVersion="10.0" unit="count" creationDate="2026-03-01 23:00:00 +0800" startDate="2026-03-01 07:00:00 +0800" endDate="2026-03-01 07:10:00 +0800" value="850"/>
+  <Record type="HKQuantityTypeIdentifierDistanceWalkingRunning" sourceName="Apple Watch" sourceVersion="10.0" unit="km" creationDate="2026-03-01 23:00:00 +0800" startDate="2026-03-01 07:00:00 +0800" endDate="2026-03-01 07:10:00 +0800" value="0.72"/>
+  <Record type="HKQuantityTypeIdentifierActiveEnergyBurned" sourceName="Apple Watch" sourceVersion="10.0" unit="kcal" creationDate="2026-03-01 23:00:00 +0800" startDate="2026-03-01 07:00:00 +0800" endDate="2026-03-01 07:10:00 +0800" value="48"/>
+  <Record type="HKQuantityTypeIdentifierRestingHeartRate" sourceName="Apple Watch" sourceVersion="10.0" unit="count/min" creationDate="2026-03-01 23:00:00 +0800" startDate="2026-03-01 00:01:00 +0800" endDate="2026-03-01 18:00:00 +0800" value="54"/>
+  <Record type="HKQuantityTypeIdentifierHeartRateVariabilitySDNN" sourceName="Apple Watch" sourceVersion="10.0" unit="ms" creationDate="2026-03-01 23:00:00 +0800" startDate="2026-03-01 07:00:00 +0800" endDate="2026-03-01 07:05:00 +0800" value="58"/>
+  <Record type="HKQuantityTypeIdentifierOxygenSaturation" sourceName="Apple Watch" sourceVersion="10.0" unit="%" creationDate="2026-03-01 23:00:00 +0800" startDate="2026-03-01 07:00:00 +0800" endDate="2026-03-01 07:02:00 +0800" value="97"/>
+  <Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="Apple Watch" sourceVersion="10.0" creationDate="2026-03-01 08:00:00 +0800" startDate="2026-03-01 00:10:00 +0800" endDate="2026-03-01 02:10:00 +0800" value="HKCategoryValueSleepAnalysisAsleepCore">
+    <MetadataEntry key="HKTimeZone" value="Asia/Shanghai"/>
+  </Record>
+  <Record type="HKCategoryTypeIdentifierSleepAnalysis" sourceName="Apple Watch" sourceVersion="10.0" creationDate="2026-03-01 08:00:00 +0800" startDate="2026-03-01 02:10:00 +0800" endDate="2026-03-01 03:00:00 +0800" value="HKCategoryValueSleepAnalysisAsleepDeep">
+    <MetadataEntry key="HKTimeZone" value="Asia/Shanghai"/>
+  </Record>
+  <Workout workoutActivityType="HKWorkoutActivityTypeRunning" duration="30" durationUnit="min" sourceName="Apple Watch" sourceVersion="10.0" creationDate="2026-03-01 07:40:00 +0800" startDate="2026-03-01 07:00:00 +0800" endDate="2026-03-01 07:30:00 +0800">
+    <MetadataEntry key="HKTimeZone" value="Asia/Shanghai"/>
+    <WorkoutStatistics type="HKQuantityTypeIdentifierDistanceWalkingRunning" startDate="2026-03-01 07:00:00 +0800" endDate="2026-03-01 07:30:00 +0800" sum="5.12" unit="km"/>
+    <WorkoutStatistics type="HKQuantityTypeIdentifierActiveEnergyBurned" startDate="2026-03-01 07:00:00 +0800" endDate="2026-03-01 07:30:00 +0800" sum="312" unit="kcal"/>
+    <WorkoutStatistics type="HKQuantityTypeIdentifierHeartRate" startDate="2026-03-01 07:00:00 +0800" endDate="2026-03-01 07:30:00 +0800" average="149" minimum="122" maximum="171" unit="count/min"/>
+  </Workout>
+  <ActivitySummary dateComponents="2026-03-01" activeEnergyBurned="640" activeEnergyBurnedGoal="600" activeEnergyBurnedUnit="kcal" appleMoveTime="64" appleMoveTimeGoal="60" appleExerciseTime="34" appleExerciseTimeGoal="30" appleStandHours="11" appleStandHoursGoal="12"/>
+</HealthData>
+

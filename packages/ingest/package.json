@@ -1,0 +1,11 @@
+{
+  "name": "@apple-health/ingest",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@apple-health/shared": "workspace:*",
+    "better-sqlite3": "^9.6.0"
+  }
+}
+

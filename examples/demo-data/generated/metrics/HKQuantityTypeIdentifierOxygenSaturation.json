@@ -1,0 +1,20 @@
+{
+  "metricId": "HKQuantityTypeIdentifierOxygenSaturation",
+  "label": "Blood Oxygen",
+  "unit": "%",
+  "aggregation": "avg",
+  "description": "Blood oxygen saturation trend.",
+  "series": [
+    {
+      "metricId": "HKQuantityTypeIdentifierOxygenSaturation",
+      "startAt": "2026-03-01T00:00:00.000Z",
+      "endAt": "2026-03-01T23:59:59.000Z",
+      "value": 97,
+      "unit": "%",
+      "sourceName": "Apple Watch",
+      "aggregation": "avg",
+      "count": 1
+    }
+  ]
+}
+

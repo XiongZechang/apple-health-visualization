@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="Apple Health Export">
+  <trk>
+    <name>Route Demo</name>
+    <trkseg>
+      <trkpt lon="116.3904" lat="39.9075"><ele>43.2</ele><time>2026-02-29T23:00:05Z</time><extensions><speed>2.1</speed></extensions></trkpt>
+      <trkpt lon="116.3912" lat="39.9078"><ele>44.0</ele><time>2026-02-29T23:00:15Z</time><extensions><speed>2.8</speed></extensions></trkpt>
+      <trkpt lon="116.3921" lat="39.9082"><ele>45.2</ele><time>2026-02-29T23:00:25Z</time><extensions><speed>3.0</speed></extensions></trkpt>
+    </trkseg>
+  </trk>
+</gpx>
+

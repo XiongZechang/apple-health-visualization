@@ -1,0 +1,22 @@
+[
+  {
+    "id": "workout-demo",
+    "activityType": "HKWorkoutActivityTypeRunning",
+    "startAt": "2026-03-01T07:00:00.000Z",
+    "endAt": "2026-03-01T07:30:00.000Z",
+    "durationSec": 1800,
+    "sourceName": "Apple Watch",
+    "distance": 5.12,
+    "distanceUnit": "km",
+    "energy": 312,
+    "energyUnit": "kcal",
+    "avgHeartRate": 149,
+    "minHeartRate": 122,
+    "maxHeartRate": 171,
+    "metadata": {
+      "HKTimeZone": "Asia/Shanghai"
+    },
+    "routeId": "route-demo"
+  }
+]
+

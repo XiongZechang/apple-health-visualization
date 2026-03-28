@@ -1,0 +1,58 @@
+{
+  "cards": [
+    {
+      "label": "Coverage",
+      "value": "2026-03-01 → 2026-03-01"
+    },
+    {
+      "label": "Workouts",
+      "value": "1",
+      "detail": "1 routes linked"
+    },
+    {
+      "label": "30d Avg Steps",
+      "value": "850"
+    },
+    {
+      "label": "30d Avg Sleep",
+      "value": "2.83 hr"
+    },
+    {
+      "label": "Latest Resting HR",
+      "value": "54 bpm"
+    },
+    {
+      "label": "ECG Records",
+      "value": "1"
+    }
+  ],
+  "highlights": [
+    "A small synthetic export drives this demo bundle.",
+    "The workflow mirrors the real app: raw files are parsed into local artifacts before the UI loads them.",
+    "Route and ECG modules are present without requiring personal health data."
+  ],
+  "dataCompleteness": [
+    {
+      "metricId": "HKQuantityTypeIdentifierStepCount",
+      "label": "Steps",
+      "points": 1
+    },
+    {
+      "metricId": "HKCategoryTypeIdentifierSleepAnalysis",
+      "label": "Sleep",
+      "points": 2
+    },
+    {
+      "metricId": "HKQuantityTypeIdentifierActiveEnergyBurned",
+      "label": "Active Energy",
+      "points": 1
+    }
+  ],
+  "sourceDistribution": [
+    {
+      "sourceName": "Apple Watch",
+      "count": 7
+    }
+  ]
+}
+

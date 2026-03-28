@@ -1,0 +1,40 @@
+{
+  "version": "0.1.0",
+  "generatedAt": "2026-03-28T00:00:00.000Z",
+  "source": {
+    "inputDir": "./examples/demo-data/raw",
+    "exportFile": "export.xml",
+    "cdaIgnored": true
+  },
+  "coverage": {
+    "startAt": "2026-03-01T00:00:00.000Z",
+    "endAt": "2026-03-01T23:59:59.000Z"
+  },
+  "modules": [
+    "overview",
+    "activity",
+    "sleep-recovery",
+    "heart-body",
+    "workouts",
+    "routes",
+    "ecg"
+  ],
+  "warnings": [],
+  "stats": {
+    "recordCount": 7,
+    "activitySummaryCount": 1,
+    "workoutCount": 1,
+    "routeCount": 1,
+    "ecgCount": 1,
+    "metricTypes": {
+      "HKQuantityTypeIdentifierStepCount": 1,
+      "HKQuantityTypeIdentifierDistanceWalkingRunning": 1,
+      "HKQuantityTypeIdentifierActiveEnergyBurned": 1,
+      "HKQuantityTypeIdentifierRestingHeartRate": 1,
+      "HKQuantityTypeIdentifierHeartRateVariabilitySDNN": 1,
+      "HKQuantityTypeIdentifierOxygenSaturation": 1,
+      "HKCategoryTypeIdentifierSleepAnalysis": 2
+    }
+  }
+}
+

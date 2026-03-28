@@ -1,0 +1,11 @@
+[
+  {
+    "id": "ecg-demo",
+    "recordedAt": "2026-03-01T19:38:34.000Z",
+    "classification": "窦性心律",
+    "lead": "导联I",
+    "samplingHz": 512,
+    "device": "Watch7,18"
+  }
+]
+

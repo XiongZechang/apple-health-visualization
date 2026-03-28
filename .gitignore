@@ -1,0 +1,12 @@
+.DS_Store
+node_modules
+dist
+coverage
+.turbo
+.vite
+
+# Personal Apple Health exports and generated artifacts must stay local.
+/data/
+/.apple-health/
+/apps/web/public/artifacts
+

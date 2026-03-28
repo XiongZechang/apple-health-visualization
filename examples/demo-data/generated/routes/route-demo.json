@@ -1,0 +1,39 @@
+{
+  "id": "route-demo",
+  "workoutId": "workout-demo",
+  "startAt": "2026-03-01T07:00:05.000Z",
+  "endAt": "2026-03-01T07:00:25.000Z",
+  "pointCount": 3,
+  "distanceKm": 0.16,
+  "elevationGain": 2,
+  "boundingBox": {
+    "minLat": 39.9075,
+    "maxLat": 39.9082,
+    "minLon": 116.3904,
+    "maxLon": 116.3921
+  },
+  "samples": [
+    {
+      "lat": 39.9075,
+      "lon": 116.3904,
+      "ele": 43.2,
+      "time": "2026-03-01T07:00:05.000Z",
+      "speed": 2.1
+    },
+    {
+      "lat": 39.9078,
+      "lon": 116.3912,
+      "ele": 44,
+      "time": "2026-03-01T07:00:15.000Z",
+      "speed": 2.8
+    },
+    {
+      "lat": 39.9082,
+      "lon": 116.3921,
+      "ele": 45.2,
+      "time": "2026-03-01T07:00:25.000Z",
+      "speed": 3
+    }
+  ]
+}
+

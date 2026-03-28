@@ -1,0 +1,20 @@
+{
+  "metricId": "HKQuantityTypeIdentifierRestingHeartRate",
+  "label": "Resting Heart Rate",
+  "unit": "count/min",
+  "aggregation": "avg",
+  "description": "Daily average resting heart rate.",
+  "series": [
+    {
+      "metricId": "HKQuantityTypeIdentifierRestingHeartRate",
+      "startAt": "2026-03-01T00:00:00.000Z",
+      "endAt": "2026-03-01T23:59:59.000Z",
+      "value": 54,
+      "unit": "count/min",
+      "sourceName": "Apple Watch",
+      "aggregation": "avg",
+      "count": 1
+    }
+  ]
+}
+
